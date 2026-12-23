@@ -1,0 +1,118 @@
+/**
+ * --------------------------------------------------------------------------------------------------------------------
+ * <copyright company="Aspose Pty Ltd" file="AssembleDocumentRequest.java">
+ *   Copyright (c) Aspose Pty Ltd
+ * </copyright>
+ * <summary>
+ *  Permission is hereby granted, free of charge, to any person obtaining a copy
+ *  of this software and associated documentation files (the "Software"), to deal
+ *  in the Software without restriction, including without limitation the rights
+ *  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ *  copies of the Software, and to permit persons to whom the Software is
+ *  furnished to do so, subject to the following conditions:
+ * 
+ *  The above copyright notice and this permission notice shall be included in all
+ *  copies or substantial portions of the Software.
+ * 
+ *  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ *  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ *  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ *  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ *  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ *  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ *  SOFTWARE.
+ * </summary>
+ * --------------------------------------------------------------------------------------------------------------------
+ */
+
+package com.groupdocs.cloud.assembly.model.requests;
+
+import java.util.Objects;
+import com.google.gson.TypeAdapter;
+import com.google.gson.annotations.JsonAdapter;
+import com.google.gson.annotations.SerializedName;
+import com.google.gson.stream.JsonReader;
+import com.google.gson.stream.JsonWriter;
+import com.groupdocs.cloud.assembly.model.*;
+import io.swagger.annotations.ApiModel;
+import io.swagger.annotations.ApiModelProperty;
+import java.io.IOException;
+import java.io.File;
+
+/**
+ * Request model for assembleDocument method.
+ */
+public class AssembleDocumentRequest {
+    
+    /**
+    * Initializes a new instance of the AssembleDocumentRequest class.
+    */      
+    public AssembleDocumentRequest()
+    {
+    }
+
+    /**
+    * Initializes a new instance of the AssembleDocumentRequest class.    
+    * @param assembleOptions Assemble Options. It should be JSON or XML with TemplateFileInfo, SaveFormat, ReportData and etc.
+    */
+    public AssembleDocumentRequest(AssembleOptions assembleOptions)
+    {
+        this.assembleOptions = assembleOptions;
+    }
+
+  @SerializedName("assembleOptions")
+  private AssembleOptions assembleOptions = null;
+
+  /**
+   * Assemble Options. It should be JSON or XML with TemplateFileInfo, SaveFormat, ReportData and etc.
+   * @return Assemble Options. It should be JSON or XML with TemplateFileInfo, SaveFormat, ReportData and etc.
+  **/
+  @ApiModelProperty(example = "new AssembleOptions()", required = true, value = "Assemble Options. It should be JSON or XML with TemplateFileInfo, SaveFormat, ReportData and etc.")
+  public AssembleOptions getAssembleOptions() {
+    return assembleOptions;
+  }
+
+  public void setAssembleOptions(AssembleOptions assembleOptions) {
+    this.assembleOptions = assembleOptions;
+  }
+
+  @Override
+  public boolean equals(java.lang.Object o) {
+    if (this == o) {
+      return true;
+    }
+
+    if (o == null || getClass() != o.getClass()) {
+      return false;
+    }
+    
+    AssembleDocumentRequest request = (AssembleDocumentRequest) o;
+    return Objects.equals(this.assembleOptions, request.assembleOptions);
+  }
+
+  @Override
+  public int hashCode() {
+    return Objects.hash(assembleOptions);
+  }
+
+  @Override
+  public String toString() {
+    StringBuilder sb = new StringBuilder();
+    sb.append("class AssembleDocumentRequest {\n");
+    
+    sb.append("    assembleOptions: ").append(toIndentedString(assembleOptions)).append("\n");
+    sb.append("}");
+    return sb.toString();
+  }
+
+  /**
+   * Convert the given object to string with each line indented by 4 spaces
+   * (except the first line).
+   */
+  private String toIndentedString(java.lang.Object o) {
+    if (o == null) {
+      return "null";
+    }
+    return o.toString().replace("\n", "\n    ");
+  }
+}
